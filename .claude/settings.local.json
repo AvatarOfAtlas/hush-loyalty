@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:github.com)",
+      "Bash(rm -rf /tmp/ruflo-install)",
+      "Bash(curl -fsSL https://cdn.jsdelivr.net/gh/ruvnet/ruflo@main/scripts/install.sh)",
+      "Bash(bash)",
+      "Bash(brew list:*)",
+      "Bash(brew install:*)",
+      "Bash(export PATH=\"/opt/homebrew/opt/node@20/bin:$PATH\")",
+      "Bash(npm --version)",
+      "Bash(bash -s -- --full)",
+      "Bash(npx claude-mem:*)",
+      "Bash(GIT_TERMINAL_PROMPT=0 git clone https://github.com/thedotmack/claude-mem.git /Users/atlas/.claude/plugins/marketplaces/thedotmack-claude-mem)",
+      "Bash(npm install:*)",
+      "Bash(ruflo --version)",
+      "Read(//Users/atlas/.claude/plugins/marketplaces/thedotmack-claude-mem/**)",
+      "Read(//Users/atlas/.claude/plugins/**)",
+      "Bash(rm -rf /Users/atlas/.claude/plugins/marketplaces/thedotmack-claude-mem)",
+      "Bash(git clone:*)",
+      "Bash(ruflo setup:*)",
+      "Bash(ruflo --help)",
+      "Bash(ruflo init:*)",
+      "Bash(ruflo status:*)",
+      "Bash(GIT_TERMINAL_PROMPT=0 git -c http.version=HTTP/1.1 clone --depth 1 https://github.com/thedotmack/claude-mem.git /Users/atlas/.claude/plugins/marketplaces/thedotmack-claude-mem)",
+      "Bash(npx --yes claude-mem@12.1.0 install --ide claude-code)",
+      "Bash(npm run:*)",
+      "Bash(node ./dist/npx-cli/index.js install --ide claude-code)",
+      "Bash(ruflo doctor:*)",
+      "Bash(node /Users/atlas/.claude/plugins/marketplaces/thedotmack-claude-mem/dist/npx-cli/index.js --version)"
+    ]
+  }
+}
